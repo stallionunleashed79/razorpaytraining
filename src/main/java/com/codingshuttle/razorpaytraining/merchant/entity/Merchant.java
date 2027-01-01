@@ -41,8 +41,10 @@ public class Merchant extends BaseAuditEntity {
     private String websiteUrl;
 
     @Column(nullable = false, length = 20)
+    @Enumerated(EnumType.STRING)
     @Builder.Default
     private MerchantStatus status = MerchantStatus.PENDING_KYC;
+
     @Column(length = 20)
     private String gstId;
 

@@ -55,6 +55,4 @@ public class Merchant extends BaseAuditEntity {
 
     @Column(length = 200)
     private String settlementBankAccountHolderName;
-
-
 }

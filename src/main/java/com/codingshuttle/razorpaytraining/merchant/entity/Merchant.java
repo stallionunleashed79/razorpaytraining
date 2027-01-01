@@ -5,15 +5,17 @@ import com.codingshuttle.razorpaytraining.common.enums.BusinessType;
 import com.codingshuttle.razorpaytraining.common.enums.MerchantStatus;
 import jakarta.persistence.*;
 import lombok.*;
+import lombok.experimental.SuperBuilder;
 
 import java.util.UUID;
 
 @Entity
 @Getter
 @Setter
-@Builder
+@SuperBuilder
 @AllArgsConstructor
 @NoArgsConstructor
+@Table(name = "merchant")
 public class Merchant extends BaseAuditEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
